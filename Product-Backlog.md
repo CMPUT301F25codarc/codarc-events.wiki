@@ -51,4 +51,20 @@
 | 03.07.01 | As an administrator, I want to remove organizers who violate app policy. | None | M | S | None | None |
 | 03.08.01 | As an administrator, I want to review logs of notifications sent by organizers. | None | M | S | None | None |
 
+### **Risk**
+Represents the consequence of not completing or breaking a feature.  
+- **High-risk** stories cause major problems if not done or if they fail.  
+- **Medium-risk** stories cause some problems.  
+- **Low-risk** stories cause minor problems.
+
+### **Priority (Pri)**
+Represents how important it is to deliver the feature.  
+- **High Priority (Must be done)** – complete first.  
+- **Medium Priority (Should be done)** – complete second.  
+- **Low Priority (Could be done)** – complete third.
+
+### **Key Acceptance Criteria**
+Describes the conditions or tests that show when a story is complete and acceptable.  
+They define the measurable outcomes that confirm the feature works as required.
+
 _Last updated 2025-10-12 • Maintainer: Product / Backlog Lead_
