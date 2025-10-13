@@ -12,17 +12,17 @@
 | 01.02.02 | As an entrant, I want to update information such as name, email, and contact information on my profile. | None | L | H | None | None |
 | 01.02.03 | As an entrant, I want to have a history of events I have registered for. | None | M | M | None | None |
 | 01.02.04 | As an entrant, I want to delete my profile. | None | M | L | None | None |
-| 01.04.01 | As an entrant, I want to receive a notification when I am chosen from the waiting list. | None | M | H | None | None |
-| 01.04.02 | As an entrant, I want to receive a notification when I am not chosen. | None | L | M | None | None |
-| 01.04.03 | As an entrant, I want to opt out of receiving notifications. | None | L | L | None | None |
-| 01.05.01 | As an entrant, I want another chance to be chosen if a selected user declines. | None | H | M | None | None |
-| 01.05.02 | As an entrant, I want to accept an invitation when chosen to participate. | None | M | H | None | None |
-| 01.05.03 | As an entrant, I want to decline an invitation when chosen to participate. | None | L | M | None | None |
-| 01.05.04 | As an entrant, I want to know how many total entrants are on the waiting list. | None | L | L | None | None |
-| 01.05.05 | As an entrant, I want to be informed about the criteria for the lottery selection process. | None | L | L | None | None |
-| 01.06.01 | As an entrant, I want to view event details by scanning a promotional QR code. | None | M | H | None | None |
-| 01.06.02 | As an entrant, I want to sign up for an event from its detail view. | None | M | H | None | None |
-| 01.07.01 | As an entrant, I want to be identified by my device instead of a username and password. | None | H | M | None | None |
+| 01.03.01 | As an entrant, I want to receive a notification when I am chosen from the waiting list. | None | M | H | None | None |
+| 01.03.02 | As an entrant, I want to receive a notification when I am not chosen. | None | L | M | None | None |
+| 01.03.03 | As an entrant, I want to opt out of receiving notifications. | None | L | L | None | None |
+| 01.04.01 | As an entrant, I want another chance to be chosen if a selected user declines. | None | H | M | None | None |
+| 01.04.02 | As an entrant, I want to accept an invitation when chosen to participate. | None | M | H | None | None |
+| 01.04.03 | As an entrant, I want to decline an invitation when chosen to participate. | None | L | M | None | None |
+| 01.04.04 | As an entrant, I want to know how many total entrants are on the waiting list. | None | L | L | None | None |
+| 01.04.05 | As an entrant, I want to be informed about the criteria for the lottery selection process. | None | L | L | None | None |
+| 01.05.01 | As an entrant, I want to view event details by scanning a promotional QR code. | None | M | H | None | None |
+| 01.05.02 | As an entrant, I want to sign up for an event from its detail view. | None | M | H | None | None |
+| 01.06.01 | As an entrant, I want to be identified by my device instead of a username and password. | None | H | M | None | None |
 | 02.01.01 | As an organizer, I want to create a new event and generate a unique QR code linking to its details. | None | M | H | None | None |
 | 02.01.04 | As an organizer, I want to set a registration period. | None | L | M | None | None |
 | 02.02.01 | As an organizer, I want to view the list of entrants who joined my event waiting list. | None | L | H | None | None |
