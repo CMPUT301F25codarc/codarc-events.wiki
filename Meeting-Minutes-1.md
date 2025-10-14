@@ -1,28 +1,29 @@
-**Meeting Minutes 1**
-Date: October 7, 2025 (Tuesday Lab Session)
-Attendees: Aurko Mazumder, Timothy Carol Sarkar, Junayed Ahmed.
-Facilitator: TA
+#**Meeting Minutes 1**
 
-**Discussion Summary:**
+##Date: October 7, 2025 (Tuesday Lab Session)
+## Attendees: Aurko Mazumder, Timothy Carol Sarkar, Junayed Ahmed.
+##Facilitator: TA
+
+#**Discussion Summary:**
 
 Our assigned TA provided guidance on how to proceed with the group project tasks.
 
 The group discussed division of work and task priorities for the upcoming week.
 
 
-**Key Points / Action Items:**
+#**Key Points / Action Items:**
 
-CRC Cards:
+###CRC Cards:
 
 One member should start working on creating the CRC (Class-Responsibility-Collaboration) cards.
 
 
-Backlog:
+###Backlog:
 
 Two members should focus on preparing and refining the product backlog.
 
 
-Storyboard:
+###Storyboard:
 
 Three members should begin building the storyboard for the project.
 
