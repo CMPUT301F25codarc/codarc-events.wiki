@@ -1,7 +1,7 @@
 Welcome to the codarc-events wiki!
 
 
-**Members**:
+# **Members**:
 
 salmananur
 PhuNguyen16
@@ -11,6 +11,6 @@ aurko616
 carols23
 
 
-**Meetings**
+# **Meetings**
 
 * [Meeting 1](https://github.com/CMPUT301F25codarc/codarc-events/wiki/Meeting-Minutes-1)
