@@ -1,7 +1,7 @@
 
-## Date: October 7, 2025 (Tuesday Lab Session)
-## Attendees: Aurko Mazumder, Timothy Carol Sarkar, Junayed Ahmed.
-## Facilitator: TA
+### Date: October 7, 2025 (Tuesday Lab Session)
+### Attendees: Aurko Mazumder, Timothy Carol Sarkar, Junayed Ahmed.
+### Facilitator: TA
 
 # **Discussion Summary:**
 
@@ -10,7 +10,7 @@ Our assigned TA provided guidance on how to proceed with the group project tasks
 The group discussed division of work and task priorities for the upcoming week.
 
 
-# **Key Points / Action Items:**
+### **Key Points / Action Items:**
 
 ### CRC Cards:
 
