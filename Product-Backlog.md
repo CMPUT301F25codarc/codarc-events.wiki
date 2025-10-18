@@ -1,4 +1,4 @@
-# Entrant User Stories Summary
+# Entrant User Stories
 
 | User Story Code | Description | Priority (H/M/L) | Story Points |  
 |:--:|:--|:--:|:--:|  
