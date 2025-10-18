@@ -7,7 +7,7 @@ For full details, including acceptance criteria, assignees, and progress status,
 
 Below is a high-level overview of the entrant user stories with their priority levels and story point estimates.
 
-# Entrant User Stories
+## Entrant User Stories
 
 | User Story Code | Description | Priority (H/M/L) | Story Points |  
 |:--:|:--|:--:|:--:|  
