@@ -28,3 +28,16 @@ Below is a high-level overview of the entrant user stories with their priority l
 | [01.05.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/18) | As an entrant, I want to view event details by scanning a QR code. | M | 5 |  
 | [01.05.02](https://github.com/CMPUT301F25codarc/codarc-events/issues/19) | As an entrant, I want to sign up for an event directly from its details page. | H | 3 |  
 | [01.06.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/20) | As an entrant, I want to be identified automatically by my device without logging in. | M | 8 |  
+
+## Admin User Stories
+
+| User Story Code | Description | Priority | Story Points |
+|:--:|:--|:--:|:--:|
+| [03.01.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/40) | As an administrator, I want to remove events. | L | 3 |
+| [03.02.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/41) | As an administrator, I want to remove profiles. | L | 3 |
+| [03.03.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/42) | As an administrator, I want to remove images. | L | 5 |
+| [03.04.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/43) | As an administrator, I want to browse events. | M | 2 |
+| [03.05.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/44) | As an administrator, I want to browse profiles. | M | 2 |
+| [03.06.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/45) | As an administrator, I want to browse uploaded images and remove them if necessary. | L | 5 |
+| [03.07.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/46) | As an administrator, I want to remove organizers that violate app policy. | L | 3 |
+| [03.08.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/47) | As an administrator, I want to review logs of all notifications sent to entrants by organizers. | M | 8 |
