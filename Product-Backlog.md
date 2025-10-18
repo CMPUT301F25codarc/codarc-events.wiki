@@ -13,11 +13,11 @@
 | [01.03.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/10) | As an entrant, I want to receive a notification when I am chosen from the waiting list. | L | 3 |  
 | [01.03.02](https://github.com/CMPUT301F25codarc/codarc-events/issues/11) | As an entrant, I want to receive a notification when I am not chosen. | L | 3 |  
 | [01.03.03](https://github.com/CMPUT301F25codarc/codarc-events/issues/12) | As an entrant, I want to opt out of receiving notifications. | L | 3 |  
-| [01.04.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/13) | As an entrant, I want another chance to be selected if someone declines. | L | 8 |  
+| [01.04.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/13) | As an entrant, I want another chance to be selected if someone declines. | H | 8 |  
 | [01.04.02](https://github.com/CMPUT301F25codarc/codarc-events/issues/14) | As an entrant, I want to accept my invitation to register when chosen. | H | 3 |  
-| [01.04.03](https://github.com/CMPUT301F25codarc/codarc-events/issues/15) | As an entrant, I want to decline an invitation when chosen. | M | 2 |  
+| [01.04.03](https://github.com/CMPUT301F25codarc/codarc-events/issues/15) | As an entrant, I want to decline an invitation when chosen. | H | 3 |  
 | [01.04.04](https://github.com/CMPUT301F25codarc/codarc-events/issues/16) | As an entrant, I want to see how many total entrants are in the waiting list. | L | 2 |  
-| [01.04.05](https://github.com/CMPUT301F25codarc/codarc-events/issues/17) | As an entrant, I want to be informed about the criteria for the lottery selection process. | L | 2 |  
-| [01.05.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/18) | As an entrant, I want to view event details by scanning a QR code. | H | 5 |  
+| [01.04.05](https://github.com/CMPUT301F25codarc/codarc-events/issues/17) | As an entrant, I want to be informed about the criteria for the lottery selection process. | M | 2 |  
+| [01.05.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/18) | As an entrant, I want to view event details by scanning a QR code. | M | 5 |  
 | [01.05.02](https://github.com/CMPUT301F25codarc/codarc-events/issues/19) | As an entrant, I want to sign up for an event directly from its details page. | H | 3 |  
 | [01.06.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/20) | As an entrant, I want to be identified automatically by my device without logging in. | M | 8 |  
