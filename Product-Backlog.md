@@ -4,7 +4,7 @@ This page provides a summary view of the product backlog for the **Event Lottery
 The backlog represents all planned user stories categorized by priority and story points, which guide development and sprint planning.  
 Each story is linked to its corresponding issue in the GitHub Project Board.
 
-For full details—including acceptance criteria, assignees, and progress status—refer directly to the [Project Board](https://github.com/CMPUT301F25codarc/codarc-events/projects/1).
+For full details, including acceptance criteria, assignees, and progress status, refer directly to the [Project Board](https://github.com/CMPUT301F25codarc/codarc-events/projects/1).
 
 Below is a high-level overview of the entrant user stories with their priority levels and story point estimates.
 
