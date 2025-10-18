@@ -20,4 +20,4 @@
 | [01.04.05](https://github.com/CMPUT301F25codarc/codarc-events/issues/17) | As an entrant, I want to be informed about the criteria for the lottery selection process. | L | 2 |  
 | [01.05.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/18) | As an entrant, I want to view event details by scanning a QR code. | H | 5 |  
 | [01.05.02](https://github.com/CMPUT301F25codarc/codarc-events/issues/19) | As an entrant, I want to sign up for an event directly from its details page. | H | 3 |  
-| [01.06.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/20) | As an entrant, I want to be identified automatically by my device without logging in. | M | 5 |  
+| [01.06.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/20) | As an entrant, I want to be identified automatically by my device without logging in. | M | 8 |  
