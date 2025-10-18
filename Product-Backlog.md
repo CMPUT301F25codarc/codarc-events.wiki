@@ -40,4 +40,4 @@ Below is a high-level overview of the entrant user stories with their priority l
 | [03.05.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/44) | As an administrator, I want to browse profiles. | M | 2 |
 | [03.06.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/45) | As an administrator, I want to browse uploaded images and remove them if necessary. | L | 5 |
 | [03.07.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/46) | As an administrator, I want to remove organizers that violate app policy. | L | 3 |
-| [03.08.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/47) | As an administrator, I want to review logs of all notifications sent to entrants by organizers. | M | 8 |
+| [03.08.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/47) | As an administrator, I want to review logs of all notifications sent to entrants by organizers. | L | 8 |
