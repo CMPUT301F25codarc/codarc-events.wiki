@@ -1,8 +1,7 @@
 # Product Backlog
 
 This page provides a summary view of the product backlog for the **Event Lottery System**.  
-The backlog represents all planned user stories categorized by priority and story points, which guide development and sprint planning.  
-Each story is linked to its corresponding issue in the GitHub Project Board.
+The backlog represents all planned user stories categorized by priority and story points, and each story is linked to its corresponding issue in the GitHub Project Board.
 
 For full details, including acceptance criteria, assignees, and progress status, refer directly to the [Project Board](https://github.com/orgs/CMPUT301F25codarc/projects/3).
 
