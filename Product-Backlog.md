@@ -29,6 +29,30 @@ Below is a high-level overview of the entrant user stories with their priority l
 | [01.05.02](https://github.com/CMPUT301F25codarc/codarc-events/issues/19) | As an entrant, I want to sign up for an event directly from its details page. | H | 3 |  
 | [01.06.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/20) | As an entrant, I want to be identified automatically by my device without logging in. | M | 8 |  
 
+## Organizer User Stories
+
+| User Story Code | Description | Priority (H/M/L) | Story Points |
+|:--:|:--|:--:|:--:|
+| [02.01.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/21) | As an organizer, I want to create a new event and generate a unique promotional QR code that links to the event description and poster. | H | 5 |
+| [02.01.04](https://github.com/CMPUT301F25codarc/codarc-events/issues/22) | As an organizer, I want to set a registration period. | H | 3 |
+| [02.02.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/23) | As an organizer, I want to view the list of entrants who joined my event waiting list. | H | 3 |
+| [02.02.02](https://github.com/CMPUT301F25codarc/codarc-events/issues/24) | As an organizer, I want to see on a map where entrants joined my event waiting list from. | L | 5 |
+| [02.02.03](https://github.com/CMPUT301F25codarc/codarc-events/issues/25) | As an organizer, I want to enable or disable the geolocation requirement for my event. | L | 3 |
+| [02.03.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/26) | As an organizer, I want to optionally limit the number of entrants who can join my waiting list. | M | 3 |
+| [02.04.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/27) | As an organizer, I want to upload an event poster to the event details page to provide visual information to entrants. | M | 5 |
+| [02.04.02](https://github.com/CMPUT301F25codarc/codarc-events/issues/28) | As an organizer, I want to update an event poster to provide visual information to entrants. | M | 3 |
+| [02.05.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/29) | As an organizer, I want to send a notification to chosen entrants to sign up for events ("you won"). | H | 5 |
+| [02.05.02](https://github.com/CMPUT301F25codarc/codarc-events/issues/30) | As an organizer, I want to set the system to sample a specified number of attendees to register for the event. | H | 5 |
+| [02.05.03](https://github.com/CMPUT301F25codarc/codarc-events/issues/31) | As an organizer, I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation. | H | 5 |
+| [02.06.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/32) | As an organizer, I want to view a list of all chosen entrants who are invited to apply. | M | 3 |
+| [02.06.02](https://github.com/CMPUT301F25codarc/codarc-events/issues/33) | As an organizer, I want to see a list of all the cancelled entrants. | L | 2 |
+| [02.06.03](https://github.com/CMPUT301F25codarc/codarc-events/issues/34) | As an organizer, I want to see a final list of entrants who enrolled for the event. | H | 3 |
+| [02.06.04](https://github.com/CMPUT301F25codarc/codarc-events/issues/35) | As an organizer, I want to cancel entrants that did not sign up for the event. | M | 3 |
+| [02.06.05](https://github.com/CMPUT301F25codarc/codarc-events/issues/36) | As an organizer, I want to export a final list of entrants who enrolled for the event in CSV format. | L | 3 |
+| [02.07.01](https://github.com/CMPUT301F25codarc/codarc-events/issues/37) | As an organizer, I want to send notifications to all entrants on the waiting list. | M | 3 |
+| [02.07.02](https://github.com/CMPUT301F25codarc/codarc-events/issues/38) | As an organizer, I want to send notifications to all selected entrants. | M | 3 |
+| [02.07.03](https://github.com/CMPUT301F25codarc/codarc-events/issues/39) | As an organizer, I want to send a notification to all cancelled entrants. | L | 2 |
+
 ## Admin User Stories
 
 | User Story Code | Description | Priority | Story Points |
