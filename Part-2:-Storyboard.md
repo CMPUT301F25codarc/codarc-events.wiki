@@ -14,4 +14,4 @@
 
 
 ## Admin Storyboard
-![](https://github.com/CMPUT301F25codarc/codarc-events/blob/aurko/doc/storyboard/images/storyboard_adminPanel.drawio.svg)
+![Admin Storyboard](https://raw.githubusercontent.com/CMPUT301F25codarc/codarc-events/main/doc/storyboard/images/storyboard_admin_dashboard.svg)
