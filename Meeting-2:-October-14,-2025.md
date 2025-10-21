@@ -48,10 +48,6 @@ The team reviewed progress and clarified priorities for the next sprint.
   <li>Update the Wiki <em>links</em> (not copies) to storyboard and product backlog in the repo.</li>
 </ul>
 
-<blockquote>
-  Work assigned and sprint details for the week of <strong>October 15–22</strong> are available on the 
-  <a href="LINK_TO_SPRINT_PLANNING_PAGE">Sprint Planning page</a>.
-</blockquote>
 
 <h3>Takeaways</h3>
 <ul>
