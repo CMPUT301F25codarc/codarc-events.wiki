@@ -3,7 +3,7 @@
 <h2>Meeting Minutes 2</h2>
 
 <p><strong>Date:</strong> October 14, 2025 (Tuesday Lab Session)<br>
-<strong>Attendees:</strong> Aurko Mazumder, Timothy Carol Sarkar, Junayed Ahmed, Phu Nguyen, Salman Nur, Subhan Noorr<br>
+<strong>Attendees:</strong> Aurko Mazumder, Timothy Carol Sarkar, Junayed Ahmed, Phu Nguyen, Salman Nur, Subhan Noor<br>
 <strong>Facilitator:</strong> TA</p>
 
 <h3>Discussion Summary</h3>
