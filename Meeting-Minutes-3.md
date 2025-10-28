@@ -7,7 +7,7 @@
   <li>Junayed Ahmed</li>
   <li>Subhan Noor</li>
   <li>Salman Nur</li>
-  <li><strong>Reviewer:</strong> Phu</li>
+  <li>Phu</li>
 </ul>
 
 <hr>
