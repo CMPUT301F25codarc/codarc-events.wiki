@@ -1,65 +1,95 @@
-**Date:** October 21, 2025  
+<h2>Meeting Summary – October 21, 2025</h2>
 
-## Attendees  
-- Timothy Carol Sarkar  
-- Aurko Mazumder  
-- Junayed Ahmed  
-- Subhan Noor  
-- Salman Nur  
+<h3>Attendees</h3>
+<ul>
+  <li>Timothy Carol Sarkar</li>
+  <li>Aurko Mazumder</li>
+  <li>Junayed Ahmed</li>
+  <li>Subhan Noor</li>
+  <li>Salman Nur</li>
+  <li><strong>Reviewer:</strong> Phu</li>
+</ul>
 
----
+<hr>
 
-## Agenda  
-- Review of project organization and coding practices  
-- Task allocation for Organizer and Entrant components  
-- Firebase setup and integration plan  
-- Version control and documentation guidelines  
+<h3>Agenda</h3>
+<ul>
+  <li>Review current project organization and coding practices</li>
+  <li>Confirm task allocation for Entrant and Organizer features</li>
+  <li>Plan initial Firebase setup and backend integration</li>
+  <li>Establish version control workflow and documentation standards</li>
+</ul>
 
----
+<hr>
 
-## Key Discussion Points & Takeaways  
+<h3>Key Discussion Points & Decisions</h3>
 
-###  Project Organization  
-- Files should be properly organized once folders for the main project are created.  
-- Maintain a clear and consistent folder hierarchy.  
-- Java code should follow the **MVC (Model–View–Controller)** structure, with descriptive names for functionality and models.  
+<h4>Project Organization</h4>
+<ul>
+  <li>The project will maintain a clear and consistent folder and package hierarchy.</li>
+  <li>All code will follow the <strong>MVC (Model–View–Controller)</strong> architectural design.</li>
+  <li>Classes and methods should have descriptive and meaningful names aligned with functionality.</li>
+</ul>
 
----
+<h4>Documentation Standards</h4>
+<ul>
+  <li>All code must include clear and consistent inline comments.</li>
+  <li>Documentation must follow the official project documentation guidelines.</li>
+  <li>Documentation deliverables include:
+    <ul>
+      <li><code>docmain</code> overview</li>
+      <li>Project wiki pages (architecture, workflows, feature documentation)</li>
+      <li>Complete <strong>JavaDocs</strong> for public-facing classes and methods</li>
+    </ul>
+  </li>
+</ul>
 
-###  Documentation  
-- Add clear and consistent comments in all code files.  
-- Follow the **official code documentation standards** provided on the website.  
-- Ensure documentation includes:  
-  - `docmain`  
-  - Subfolder **wiki materials**  
-  - **JavaDocs**  
+<h4>Task Division</h4>
+<table border="1" cellpadding="6" cellspacing="0">
+  <tr>
+    <th>Area</th>
+    <th>Assigned To</th>
+    <th>Responsibility</th>
+  </tr>
+  <tr>
+    <td>Entrant Features</td>
+    <td>Junayed, Timothy, Aurko</td>
+    <td>Implement Entrant UI flows and user interactions</td>
+  </tr>
+  <tr>
+    <td>Organizer Features</td>
+    <td>Subhan, Salman</td>
+    <td>Implement Organizer screens and event management functionality</td>
+  </tr>
+  <tr>
+    <td>Cross-Component Review / QA</td>
+    <td>Phu</td>
+    <td>Review code, ensure consistency, maintain documentation quality</td>
+  </tr>
+</table>
 
----
+<h4>Firebase Integration</h4>
+<ul>
+  <li>Firebase setup should be initialized early to prevent backend delays.</li>
+  <li>Configuration steps will be documented in the project wiki for consistency.</li>
+</ul>
 
-###  Task Division  
-- **Entrant Features:** 3 team members will develop Entrant functionalities.  
-- **Organizer Features:** 2 team members will focus on Organizer components.  
-- **Review Role:** 1 team member will review, cross-check, and refine details across all components.  
+<h4>Version Control (Git Workflow)</h4>
+<ul>
+  <li>Use <strong>feature branches</strong> for all development tasks.</li>
+  <li><strong>No direct commits</strong> to <code>main</code>.</li>
+  <li>Do not commit on behalf of other members.</li>
+  <li>Members should communicate progress frequently to avoid overlap.</li>
+</ul>
 
----
+<hr>
 
-###  Firebase Integration  
-- Set up Firebase as soon as possible to avoid delays in backend integration.  
-
----
-
-###  Version Control (Git)  
-- Be cautious with merges and commits to avoid broken code.  
-- Do **not** commit on another person’s behalf.  
-- Each member must decide and communicate which part of the project they are responsible for.  
-
----
-
- **Action Items:**  
-- Create and organize main project folders.  
-- Initialize Firebase integration.  
-- Apply documentation standards and maintain clear comments.  
-- Coordinate roles and communicate progress regularly.
-
+<h3>Action Items</h3>
+<ol>
+  <li>Create and organize the main project folder structure.</li>
+  <li>Initialize Firebase and verify backend connectivity.</li>
+  <li>Begin work on Entrant and Organizer features according to assignments.</li>
+  <li>Maintain consistent documentation and JavaDocs during development.</li>
+</ol>
 
 
