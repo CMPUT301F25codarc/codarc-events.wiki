@@ -79,7 +79,6 @@
 | Accept or decline invitations | Event |
 | Receive and view notifications |  |
 | Update user profile information | UserProfileActivity |
-| Handle navigation back to MainActivity |  |
 
 ## Class: EntrantDB
 
@@ -104,7 +103,6 @@
 | Sync updated profile data to database |  |
 | Display entrant’s joined or past events |  |
 | Manage logout, password reset, or account deletion |  |
-| Handle navigation back to EventBrowserActivity or MainActivity |  |
 | Provide UI feedback for profile operations |  |
 
 ---
@@ -126,7 +124,6 @@
 | Configure registration period and rules |  |
 | Enable or disable geolocation requirement | |
 | Upload visuals to event page |  |
-| Handle navigation back to MainActivity |  |
 
 ## Class: OrganizerDB
 | **Responsibility** | **Collaborator(s)** |
@@ -152,7 +149,6 @@
 | Remove events and profiles | |
 | Remove images |  |
 | Review notification logs | |
-| Handle navigation back to MainActivity |  |
 
 ## Class: LotteryService
 
