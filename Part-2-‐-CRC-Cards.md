@@ -5,15 +5,15 @@
 
 | **Responsibility** | **Collaborator(s)** |
 |---|---|
-| Store event details and metadata | |
-| Maintain poster for event pages | |
-| Provide poster URLs to event pages |  |
-| Maintain waiting list reference | EventWaitingList |
-| Validate registration window | Schedule |
-| Manage event lifecycle (open or close registration) | Organizer |
+| Store event details and metadata | EventWaitingList |
+| Maintain poster for event pages | Organizer |
+| Provide poster URLs to event pages | LotteryService |
+| Maintain waiting list reference | |
+| Validate registration window | |
+| Manage event lifecycle (open or close registration) | |
 | Provide geolocation checks for entry rules | |
 | Generate and provide QR code for sharing |  
-| Facilitate Lottery for Entrants | Lottery Event | |
+| Facilitate Lottery for Entrants | |
 | Give out invitation with status |  |
 | Handle invite expiry logic |  |
 | Notify entrant about invitation updates |  |
@@ -77,8 +77,8 @@
 |---|---|
 | Join or leave a waiting list for an event | EventWaitingList |
 | Accept or decline invitations | Event |
-| Receive and view notifications |  |
-| Update user profile information | UserProfileActivity |
+| Receive and view notifications | UserProfileActivity |
+| Update user profile information |  |
 
 ## Class: EntrantDB
 
@@ -136,8 +136,8 @@
 
 | **Responsibility** | **Collaborator(s)** |
 |---|---|
-| Enforce and present policies |  |
-| Respect entrant notification opt-outs | Entrant |
+| Enforce and present policies | Entrant |
+| Respect entrant notification opt-outs |  |
 | Record delivery logs |  |
 
 ---
@@ -155,11 +155,11 @@
 | **Responsibility** | **Collaborator(s)** |
 |---|---|
 | Randomly sample entrants for a round | EventWaitingList |
-| Perform a lottery draw |  |
+| Perform a lottery draw | Entrant |
 | Track selected entrants |  |
 | Redraw replacements on cancellations |  |
 | Log outcomes of draws |  |
-| Send “won” and “not chosen” notifications | Entrant |
+| Send “won” and “not chosen” notifications |  |
 
 ---
 
