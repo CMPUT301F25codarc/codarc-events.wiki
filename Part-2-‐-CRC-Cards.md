@@ -36,17 +36,17 @@
 | **Responsibility** | **Collaborator(s)** |
 |---|---|
 | Display available events | EventRepository |
-| Filter and sort events |  |
+| Filter and sort events | Event |
 | Hold user search preferences |  |
 | Build event query constraints |  |
 | Apply distance and location constraints |  |
 | Reset or clear filters |  |
-| Show availability based on registration window | Event |
+| Show availability based on registration window | |
 | Show distance or map context |  |
-| Navigate to event detail view | Event |
+| Navigate to event detail view | |
 | Capture entrant join location | Entrant |
-| Verify geolocation rules for event | Event |
-| Generate organizer map of entrant join locations | Event |
+| Verify geolocation rules for event |  |
+| Generate organizer map of entrant join locations |  |
 | Provide distance filtering for browsing | |
 
 ---
@@ -58,7 +58,7 @@
 | Track entrants who joined | Entrant |
 | Enforce optional capacity limit based on Organizer request | Organizer |
 | Provide entrant pool to lottery | LotteryService |
-| Provide geolocation data to organizer | Organizer |
+| Provide geolocation data to organizer | |
 | Upkeep waiting list state |  |
 
 ## Class: Entrant
@@ -66,13 +66,13 @@
 | **Responsibility** | **Collaborator(s)** |
 |---|---|
 | Join a waiting list for an event | EventWaitingList |
-| Leave a waiting list for an event | EventWaitingList |
+| Leave a waiting list for an event |  |
 | Manage entrant profile and update information |  |
 | Accept an invite | Event |
-| Decline an invite | Event |
+| Decline an invite |  |
 | Receive notifications |  |
 | Track device ID for authentication | |
-| Scan event QR codes to join or view event | Event |
+| Scan event QR codes to join or view event |  |
 | Generate unique device IDs |  |
 | Associate account with device ID |  |
 
@@ -83,12 +83,12 @@
 | **Responsibility** | **Collaborator(s)** |
 |---|---|
 | Create and edit events | Event |
-| Configure registration period and rules | Event |
-| Enable or disable geolocation requirement | Event |
-| Manage waiting list capacity | EventWaitingList |
-| Upload visuals to event page | Event |
+| Configure registration period and rules | |
+| Enable or disable geolocation requirement |  |
+| Manage waiting list capacity |  |
+| Upload visuals to event page |  |
 | Send notifications to entrants | Entrant |
-| Respect entrant notification opt-outs | Entrant |
+| Respect entrant notification opt-outs |  |
 | Record delivery logs |  |
 
 ---
