@@ -1,18 +1,6 @@
 # CRC Cards — Event Lottery System App
 ---
 
-## Class: MainActivity
-
-| **Responsibility** | **Collaborator(s)** |
-|---|---|
-| Launch app entry point | N/A |
-| Host fragments for browsing, profile, and organizer dashboards | EventBrowser, Entrant, Organizer |
-| Handle navigation | N/A |
-| Handle QR scanning intents | QRCodeService |
-| Initialize global services | GeolocationService, NotificationService |
-
----
-
 ## Class: Event
 
 | **Responsibility** | **Collaborator(s)** |
