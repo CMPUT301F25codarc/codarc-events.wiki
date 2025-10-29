@@ -26,8 +26,8 @@
 | Upkeep registration state |  |
 | Produce final enrolled list for export to CSV | |
 | Export the final enrolled list as CSV | |
-| Generate QR code for event | Event |
-| Decode scanned data to event | Event |
+| Generate QR code for event |  |
+| Decode scanned data to event |  |
 | Route scan to event page or join process |  |
 
 
