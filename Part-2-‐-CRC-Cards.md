@@ -31,7 +31,7 @@
 | Route scan to event page or join process |  |
 
 
-## Class: EventBrowser
+## Class: EventBrowserActivity
 
 | **Responsibility** | **Collaborator(s)** |
 |---|---|
@@ -51,7 +51,7 @@
 
 ---
 
-## Class: EventWaitingList
+## Class: EventDB
 
 | **Responsibility** | **Collaborator(s)** |
 |---|---|
@@ -65,16 +65,47 @@
 
 | **Responsibility** | **Collaborator(s)** |
 |---|---|
-| Join a waiting list for an event | EventWaitingList |
-| Leave a waiting list for an event |  |
-| Manage entrant profile and update information |  |
-| Accept an invite | Event |
-| Decline an invite |  |
-| Receive notifications |  |
-| Track device ID for authentication | |
-| Scan event QR codes to join or view event |  |
-| Generate unique device IDs |  |
-| Associate account with device ID |  |
+| Manage profile data and preferences in memory | EntrantDB |
+| Authenticate using stored device ID |  |
+| Scan event QR codes to join or view events |  |
+
+---
+
+## Class: EntrantActivity
+
+| **Responsibility** | **Collaborator(s)** |
+|---|---|
+| Join or leave a waiting list for an event | EventWaitingList |
+| Accept or decline invitations | Event |
+| Receive and view notifications |  |
+| Update user profile information | UserProfileActivity |
+| Handle navigation back to MainActivity |  |
+
+## Class: EntrantDB
+
+| **Responsibility** | **Collaborator(s)** |
+|---|---|
+| Maintain entrant profiles and device IDs | Entrant |
+| Maintain event participation history | EventDB |
+| Store and update entrant invitation status | Event |
+| Fetch entrant data for profile screen | UserProfileActivity |
+| Generate unique device IDs for new entrants |  |
+| Provide CRUD operations for entrant records |  |
+
+---
+
+## Class: UserProfileActivity
+
+| **Responsibility** | **Collaborator(s)** |
+|---|---|
+| Display entrant profile information | EntrantDB |
+| Allow editing of user details | Entrant |
+| Handle profile picture upload and updates |  |
+| Sync updated profile data to database |  |
+| Display entrant’s joined or past events |  |
+| Manage logout, password reset, or account deletion |  |
+| Handle navigation back to EventBrowserActivity or MainActivity |  |
+| Provide UI feedback for profile operations |  |
 
 ---
 
@@ -82,29 +113,46 @@
 
 | **Responsibility** | **Collaborator(s)** |
 |---|---|
-| Create and edit events | Event |
-| Configure registration period and rules | |
-| Enable or disable geolocation requirement |  |
-| Manage waiting list capacity |  |
-| Upload visuals to event page |  |
+| Manage waiting list capacity | EventDB |
 | Send notifications to entrants | Entrant |
 | Respect entrant notification opt-outs |  |
 | Record delivery logs |  |
 
----
+## Class: OrganizerActivity
+
+| **Responsibility** | **Collaborator(s)** |
+|---|---|
+| Create and edit events | Event |
+| Configure registration period and rules |  |
+| Enable or disable geolocation requirement | |
+| Upload visuals to event page |  |
+| Handle navigation back to MainActivity |  |
+
+## Class: OrganizerDB
+| **Responsibility** | **Collaborator(s)** |
+|---|---|
+| Store events | Event |
+| Store delivery logs |  |
+
 
 ## Class: Administrator
+
+| **Responsibility** | **Collaborator(s)** |
+|---|---|
+| Enforce and present policies |  |
+| Respect entrant notification opt-outs | Entrant |
+| Record delivery logs |  |
+
+---
+
+## Class: AdministratorActivity
 
 | **Responsibility** | **Collaborator(s)** |
 |---|---|
 | Remove events and profiles | |
 | Remove images |  |
 | Review notification logs | |
-| Enforce and present policies |  |
-| Respect entrant notification opt-outs | Entrant |
-| Record delivery logs |  |
-
----
+| Handle navigation back to MainActivity |  |
 
 ## Class: LotteryService
 
