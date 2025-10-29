@@ -17,15 +17,15 @@
 
 | **Responsibility** | **Collaborator(s)** |
 |---|---|
-| Store event details and metadata | EventRepository |
+| Store event details and metadata | |
 | Maintain poster for event pages | |
 | Provide poster URLs to event pages |  |
-| Maintain waiting list reference | WaitingList |
+| Maintain waiting list reference | EventWaitingList |
 | Validate registration window | Schedule |
 | Manage event lifecycle (open or close registration) | Organizer |
-| Provide geolocation checks for entry rules | GeolocationService |
-| Generate and provide QR code for sharing | QRCodeService |
-| Participate in selection rounds | SelectionRound |
+| Provide geolocation checks for entry rules | |
+| Generate and provide QR code for sharing |  
+| Facilitate Lottery for Entrants | Lottery Event | |
 | Give out invitation with status |  |
 | Handle invite expiry logic |  |
 | Notify entrant about invitation updates |  |
@@ -77,14 +77,14 @@
 
 | **Responsibility** | **Collaborator(s)** |
 |---|---|
-| Join a waiting list for an event | WaitingList, Event |
-| Leave a waiting list for an event | WaitingList, Event |
+| Join a waiting list for an event | EventWaitingList |
+| Leave a waiting list for an event | EventWaitingList |
 | Manage entrant profile and update information |  |
 | Accept an invite | Event |
 | Decline an invite | Event |
 | Receive notifications |  |
-| Track device ID for authentication | AuthenticationDeviceIdProvider |
-| Scan event QR codes to join or view event |  Event |
+| Track device ID for authentication | |
+| Scan event QR codes to join or view event | Event |
 | Generate unique device IDs |  |
 | Associate account with device ID |  |
 
@@ -94,13 +94,12 @@
 
 | **Responsibility** | **Collaborator(s)** |
 |---|---|
-| Create and edit events | Event, EventRepository |
-| Configure registration period and rules | Event, Schedule |
-| Enable or disable geolocation requirement | GeolocationService, Event |
-| Manage waiting list capacity | WaitingList |
-| Upload visuals to event page | ImageStorage, Event |
-| Run lotteries and confirm winners | LotteryService, SelectionRound |
-| Send notifications to entrants |  |
+| Create and edit events | Event |
+| Configure registration period and rules | Event |
+| Enable or disable geolocation requirement | Event |
+| Manage waiting list capacity | EventWaitingList |
+| Upload visuals to event page | Event |
+| Send notifications to entrants | Entrant |
 | Respect entrant notification opt-outs | Entrant |
 | Record delivery logs |  |
 
@@ -110,7 +109,7 @@
 
 | **Responsibility** | **Collaborator(s)** |
 |---|---|
-| Remove events and profiles | EventRepository, ProfileRepository |
+| Remove events and profiles | |
 | Remove images |  |
 | Review notification logs | |
 | Enforce and present policies |  |
@@ -123,7 +122,7 @@
 
 | **Responsibility** | **Collaborator(s)** |
 |---|---|
-| Randomly sample entrants for a round | WaitingList, SelectionRound |
+| Randomly sample entrants for a round | EventWaitingList |
 | Perform a lottery draw |  |
 | Track selected entrants |  |
 | Redraw replacements on cancellations |  |
