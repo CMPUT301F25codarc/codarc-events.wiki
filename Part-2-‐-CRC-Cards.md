@@ -37,14 +37,14 @@
 |---|---|
 | Display available events | EventRepository |
 | Filter and sort events | Event |
-| Hold user search preferences |  |
+| Hold user search preferences | Entrant |
 | Build event query constraints |  |
 | Apply distance and location constraints |  |
 | Reset or clear filters |  |
 | Show availability based on registration window | |
 | Show distance or map context |  |
 | Navigate to event detail view | |
-| Capture entrant join location | Entrant |
+| Capture entrant join location |  |
 | Verify geolocation rules for event |  |
 | Generate organizer map of entrant join locations |  |
 | Provide distance filtering for browsing | |
