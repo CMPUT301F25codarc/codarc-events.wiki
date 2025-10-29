@@ -1,16 +1,22 @@
 # Storyboards
 
-## Login Flow Storyboard
-![Login Flow](https://raw.githubusercontent.com/CMPUT301F25codarc/codarc-events/main/doc/storyboard/images/storyboard_login_flow_new.svg)
+---
 
+## Entrant Dashboard
+![Entrant Dashboard - 1](https://github.com/CMPUT301F25codarc/codarc-events/blob/main/doc/storyboard/images/Entrant_Dashboard-1.png)
+![Entrant Dashboard - 2](https://github.com/CMPUT301F25codarc/codarc-events/blob/main/doc/storyboard/images/Entrant_Dashboard-2.png)
 
-## Entrant Storyboard
-![Entrant Storyboard](https://raw.githubusercontent.com/CMPUT301F25codarc/codarc-events/main/doc/storyboard/images/Entrant%20Storyboards.drawio.svg)
+---
 
+## Organizer Dashboard
+![Organizer Dashboard - 1](https://github.com/CMPUT301F25codarc/codarc-events/blob/main/doc/storyboard/images/Organizer_Dashboard-1.png)
+![Organizer Dashboard - 2](https://github.com/CMPUT301F25codarc/codarc-events/blob/main/doc/storyboard/images/Organizer_Dashboard-2.png)
 
-## Organizer Storyboard
-![Organizer Storyboard](https://raw.githubusercontent.com/CMPUT301F25codarc/codarc-events/main/doc/storyboard/images/storyboard_organizerDashboard.svg)
+---
 
+## Admin Dashboard
+![Admin Dashboard - 1](https://github.com/CMPUT301F25codarc/codarc-events/blob/main/doc/storyboard/images/Admin_Dashboard-1.png)
+![Admin Dashboard - 2](https://github.com/CMPUT301F25codarc/codarc-events/blob/main/doc/storyboard/images/Admin_Dashboard-2.png)
+![Admin Dashboard - 3](https://github.com/CMPUT301F25codarc/codarc-events/blob/main/doc/storyboard/images/Admin_dashboard-3.png)
+![Admin Dashboard - 4](https://github.com/CMPUT301F25codarc/codarc-events/blob/main/doc/storyboard/images/Admin_dashboard-4.png)
 
-## Admin Storyboard
-![Admin Storyboard](https://raw.githubusercontent.com/CMPUT301F25codarc/codarc-events/main/doc/storyboard/images/storyboard_admin_dashboard.svg)
