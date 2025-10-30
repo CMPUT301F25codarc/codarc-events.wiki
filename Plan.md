@@ -12,8 +12,6 @@ This plan keeps the structure simple and “good enough” for a student project
 - models/: Plain POJOs (Event, Entrant, WaitlistEntry, Draw/Invitation if needed)
 - utils/: Only cross-cutting helpers (QRCodeUtils, DateTimeUtils) – optional
 
-No services/DI layer. Small validations live next to the UI that needs them. Extract only if reused 3+ times.
-
 ---
 
 ## CRC → Code Mapping (practical)
