@@ -1,4 +1,4 @@
-# Lean Implementation Plan (Aligned to CRC and User Stories)
+# Implementation Plan (Aligned to CRC and User Stories)
 
 This plan keeps the structure simple and “good enough” for a student project. It aligns directly with `Desc/crc.md` and implements `part 3/user_stories/user_stories.md` with minimal ceremony.
 
