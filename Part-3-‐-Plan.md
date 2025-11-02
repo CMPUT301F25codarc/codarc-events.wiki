@@ -91,7 +91,6 @@ Exit: App opens list → details (via list or QR).
 User stories in this stage:
 - ~01.06.01 Entrant Device Identification~
 - ~01.01.03 Entrant View Event List (UI shell only)~
-- 01.05.01 Entrant View Event via QR (Postponed until after 02.01.01)
 
 Files to create/modify:
 - Java
@@ -120,8 +119,8 @@ Exit: Entrant can join/leave; UI reflects state.
 User stories in this stage:
 - ~01.01.03 Entrant View Event List~
 - ~01.05.02 Entrant Sign Up from Event Details~
-- 01.01.01 Entrant Join Waiting List
-- 01.01.02 Entrant Leave Waiting List
+- ~01.01.01 Entrant Join Waiting List~
+- ~01.01.02 Entrant Leave Waiting List~
 
 Files to create/modify:
 - Java
@@ -141,9 +140,10 @@ Exit: Organizer can create event and see list.
 
 User stories in this stage:
 - ~02.01.01 Organizer Create Event and Generate QR Code (QR file/link only; generator optional)~
-- 02.01.04 Organizer Set Registration Period
+- ~02.01.04 Organizer Set Registration Period~
 - 02.03.01 Organizer Limit Entrant Count (enforced in join path)
 - 02.02.01 Organizer View Entrant List
+- 01.05.01 Entrant View Event via QR
 
 Files to create/modify:
 - Java
