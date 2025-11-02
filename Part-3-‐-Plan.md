@@ -140,7 +140,7 @@ Files to create/modify:
 Exit: Organizer can create event and see list.
 
 User stories in this stage:
-- 02.01.01 Organizer Create Event and Generate QR Code (QR file/link only; generator optional)
+- ~02.01.01 Organizer Create Event and Generate QR Code (QR file/link only; generator optional)~
 - 02.01.04 Organizer Set Registration Period
 - 02.03.01 Organizer Limit Entrant Count (enforced in join path)
 - 02.02.01 Organizer View Entrant List
