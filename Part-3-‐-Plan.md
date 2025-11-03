@@ -5,7 +5,12 @@ This plan keeps the structure simple and “good enough” for a student project
 ---
 
 ## Minimal Project Structure
-- activities/ and fragments/: Screens with click handlers and basic state
+- views/ (Activities/Fragments): Screens with UI and click handlers only
+- controllers/: Business logic and validation (separated from UI for testability)
+  - `CreateEventController` - event creation validation and persistence
+  - `JoinWaitlistController` - waitlist join validation and logic
+  - `LeaveWaitlistController` - waitlist leave validation and logic
+  - `EventValidationHelper` - shared validation utilities
 - data/: Lightweight Firestore helpers
   - `EventDB` (events + waitlist subcollection)
   - `EntrantDB` (entrant profiles/device identity mirror)
@@ -68,12 +73,20 @@ class EntrantDB {
 
 ---
 
-## Simple Validation Rules (inline)
+## Controller Separation (MVC Pattern)
+Business logic and validation must be separated from Activities into controller classes:
+- Controllers handle all validation, business rules, and orchestrate data operations
+- Activities only handle UI (display, user input, navigation, Toast messages)
+- Controllers are pure Java classes (minimal Android dependencies) for easy unit testing
+- Each user action (create event, join waitlist, etc.) should have a corresponding controller method
+
+### Simple Validation Rules (in controllers)
 - Registration window: `now` within `[start, end]` before allowing join
 - Capacity: if `maxCapacity` set, disallow when reached
 - Duplicate join: joining twice does nothing (idempotent)
+- Profile registration: must be registered before joining waitlist
 
-Place these checks inside the click handler in `EventDetailsActivity` before calling `EventDB.joinWaitlist()`.
+These checks are implemented in `JoinWaitlistController` and `EventValidationHelper`.
 
 ---
 
@@ -126,8 +139,11 @@ Files to create/modify:
 - Java
   - app/src/main/java/.../data/EventDB.java
     - getAllEvents(), getEvent(), joinWaitlist(), leaveWaitlist()
-  - app/src/main/java/.../activities/EventBrowserActivity.java (bind list)
-  - app/src/main/java/.../activities/EventDetailsActivity.java (join/leave clicks, inline validation)
+  - app/src/main/java/.../controllers/JoinWaitlistController.java (validation + business logic)
+  - app/src/main/java/.../controllers/LeaveWaitlistController.java (validation + business logic)
+  - app/src/main/java/.../controllers/EventValidationHelper.java (shared validation utilities)
+  - app/src/main/java/.../views/EventBrowserActivity.java (bind list)
+  - app/src/main/java/.../views/EventDetailsActivity.java (join/leave clicks, delegate to controllers)
 - Layout
   - res/layout/item_event.xml (event row)
   - res/layout/activity_event_details.xml (add Join/Leave buttons)
@@ -141,16 +157,17 @@ Exit: Organizer can create event and see list.
 User stories in this stage:
 - ~02.01.01 Organizer Create Event and Generate QR Code (QR file/link only; generator optional)~
 - ~02.01.04 Organizer Set Registration Period~
-- 02.03.01 Organizer Limit Entrant Count (enforced in join path)
+- ~02.03.01 Organizer Limit Entrant Count (enforced in join path)~
 - 02.02.01 Organizer View Entrant List
 - 01.05.01 Entrant View Event via QR
 
 Files to create/modify:
 - Java
-  - app/src/main/java/.../activities/CreateEventActivity.java (form + write)
-  - app/src/main/java/.../activities/EntrantListActivity.java (list waitlist)
+  - app/src/main/java/.../controllers/CreateEventController.java (validation + event creation logic)
+  - app/src/main/java/.../views/CreateEventActivity.java (form UI, delegate to controller)
+  - app/src/main/java/.../views/EntrantListActivity.java (list waitlist)
   - app/src/main/java/.../data/EventDB.java
-    - createEvent(), getWaitlist(eventId)
+    - addEvent(), getWaitlist(eventId)
   - app/src/main/java/.../utils/QRCodeUtils.java (optional encode(eventId) only)
 - Layout
   - res/layout/activity_create_event.xml
