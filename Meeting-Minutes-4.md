@@ -77,7 +77,7 @@
     </tr>
     <tr>
       <td><strong>Aurko</strong></td>
-      <td> Notifications for entrants, Notifications page, Pair programming with Junayed and Timothy </td>
+      <td>Storyboards, Notifications for entrants, Notifications page, Pair programming with Junayed and Timothy </td>
     </tr>
     <tr>
       <td><strong>Subhan</strong></td>
