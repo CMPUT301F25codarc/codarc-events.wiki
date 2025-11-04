@@ -69,7 +69,7 @@
   <tbody>
     <tr>
       <td><strong>Timothy</strong></td>
-      <td> Organizer's View Entrant Logic, Entrant Page and xml, Pair programming with Junayed and Aurko</td>
+      <td> Update Meeting Minutes, Organizer's View Entrant Logic, Entrant Page and xml, Pair programming with Junayed and Aurko</td>
     </tr>
     <tr>
       <td><strong>Junayed</strong></td>
