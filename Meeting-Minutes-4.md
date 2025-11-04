@@ -85,7 +85,7 @@
     </tr>
     <tr>
       <td><strong>Salman</strong></td>
-      <td>Entrant's Waiting List and joining list logic </td>
+      <td>Initial User Stories, code reviews, Event logic </td>
     </tr>
     <tr>
       <td><strong>Phu</strong></td>
