@@ -73,7 +73,7 @@
     </tr>
     <tr>
       <td><strong>Junayed</strong></td>
-      <td>Storyboards, Profile Creation Page , Organizer's lottery connection with View Entrants Page, Pair programming with Timothy(Joining and Leaving list logic) and Aurko </td>
+      <td>Update Storyboards, Profile Creation Page , Organizer's lottery connection with View Entrants Page, Run lottery logic, Implement Entrant Waitlist Count and Lottery Info Popup (US 01.04.05 & 01.04.05) Pair programming with Timothy(Joining and Leaving list logic) and Aurko </td>
     </tr>
     <tr>
       <td><strong>Aurko</strong></td>
