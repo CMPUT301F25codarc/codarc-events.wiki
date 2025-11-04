@@ -69,7 +69,7 @@
   <tbody>
     <tr>
       <td><strong>Timothy</strong></td>
-      <td> Update Meeting Minutes, Organizer's View Entrant Logic, View Entrant Page and xml, Pair programming with Junayed(Joining and Leaving list logic ) and Aurko</td>
+      <td> Update Meeting Minutes and story boards, Organizer's View Entrant Logic, View Entrant Page and xml, Pair programming with Junayed(Joining and Leaving list logic ) and Aurko</td>
     </tr>
     <tr>
       <td><strong>Junayed</strong></td>
