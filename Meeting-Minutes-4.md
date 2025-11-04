@@ -85,7 +85,7 @@
     </tr>
     <tr>
       <td><strong>Salman</strong></td>
-      <td>Waiting List</td>
+      <td>Entrant's Waiting List and joining list logic </td>
     </tr>
     <tr>
       <td><strong>Phu</strong></td>
