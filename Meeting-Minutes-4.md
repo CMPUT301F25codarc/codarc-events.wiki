@@ -69,11 +69,11 @@
   <tbody>
     <tr>
       <td><strong>Timothy</strong></td>
-      <td> Update Meeting Minutes, Organizer's View Entrant Logic, Entrant Page and xml, Pair programming with Junayed and Aurko</td>
+      <td> Update Meeting Minutes, Organizer's View Entrant Logic, View Entrant Page and xml, Pair programming with Junayed(Joining and Leaving list logic ) and Aurko</td>
     </tr>
     <tr>
       <td><strong>Junayed</strong></td>
-      <td>Storyboards, Profile Creation Page , Organizer's lottery connection with View Entrants Page, Pair programming with Timothy and Aurko </td>
+      <td>Storyboards, Profile Creation Page , Organizer's lottery connection with View Entrants Page, Pair programming with Timothy(Joining and Leaving list logic) and Aurko </td>
     </tr>
     <tr>
       <td><strong>Aurko</strong></td>
