@@ -77,7 +77,7 @@
     </tr>
     <tr>
       <td><strong>Aurko</strong></td>
-      <td>Storyboards, Organizer Notifying Chosen Entrants, Organizer Sampling Attendees, Notifications page, Notifications for Entrants, Entrant Accepting Invitation, Entrant Declining Invitation, Pair programming with Junayed and Timothy </td>
+      <td>Update Storyboards, Organizer Notifying Chosen Entrants, Organizer Sampling Attendees, Notifications page, Notifications for Entrants, Entrant Accepting Invitation, Entrant Declining Invitation, Pair programming with Junayed and Timothy </td>
     </tr>
     <tr>
       <td><strong>Subhan</strong></td>
