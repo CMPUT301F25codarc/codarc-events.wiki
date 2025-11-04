@@ -89,7 +89,7 @@
     </tr>
     <tr>
       <td><strong>Phu</strong></td>
-      <td>(to be filled in)</td>
+      <td>CRC cards correction and Writing Tests</td>
     </tr>
   </tbody>
 </table>
