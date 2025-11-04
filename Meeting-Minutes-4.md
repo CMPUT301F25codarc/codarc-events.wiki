@@ -1,6 +1,6 @@
 <h1> Meeting Minutes 4</h1>
 
-<p><strong>Date:</strong> (add date here)<br>
+<p><strong>Date:</strong> (28th October, 2025)<br>
 <strong>Attendees:</strong> Everyone (Subhan, Salman, Timothy, Aurko, Junayed, Phu)</p>
 
 <hr>
@@ -69,19 +69,19 @@
   <tbody>
     <tr>
       <td><strong>Timothy</strong></td>
-      <td>Storyboards, List of Events</td>
+      <td> Organizer's View Entrant Logic, Entrant Page and xml, Pair programming with Junayed and Aurko</td>
     </tr>
     <tr>
       <td><strong>Junayed</strong></td>
-      <td>Storyboards, Joining List</td>
+      <td>Storyboards, Profile Creation Page , Organizer's lottery connection with View Entrants Page, Pair programming with Timothy and Aurko </td>
     </tr>
     <tr>
       <td><strong>Aurko</strong></td>
-      <td>(to be filled in)</td>
+      <td> Notifications for entrants, Notifications page, Pair programming with Junayed and Timothy </td>
     </tr>
     <tr>
       <td><strong>Subhan</strong></td>
-      <td>(to be filled in)</td>
+      <td>Code base creation, Firebase Setup, Merging Individual PRs, Entrant logic</td>
     </tr>
     <tr>
       <td><strong>Salman</strong></td>
