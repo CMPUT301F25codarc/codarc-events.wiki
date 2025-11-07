@@ -164,7 +164,7 @@
 
 | **Responsibility** | **Collaborator(s)** |
 |---|---|
-| Decode scanned data to event |  |
-| Route scan to event page or join process |  |
+| Decode scanned data to event | Entrant |
+| Route scan to event page or join process | Organizer |
 
 Last updated: October 29th, 2025
