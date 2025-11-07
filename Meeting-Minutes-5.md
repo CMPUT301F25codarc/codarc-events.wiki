@@ -9,7 +9,7 @@
 
   <tr>
     <td><strong>Phu</strong></td>
-    <td>Corrected CRC cards, finalized class responsibilities, began writing test cases for model classes.</td>
+    <td>Corrected CRC cards, finalized class responsibilities, begin writing tests.</td>
   </tr>
 
   <tr>
