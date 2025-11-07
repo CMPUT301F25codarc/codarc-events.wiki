@@ -14,27 +14,27 @@
 
   <tr>
     <td><strong>Junayed</strong></td>
-    <td>UI adjustments, added JavaDoc to core UI controllers, fixed minor logic issues in event joining/leaving and profile display.</td>
+    <td>UI adjustments, add proper JavaDocs, fix minor logic issues in event joining/leaving and profile display.</td>
   </tr>
 
   <tr>
     <td><strong>Timothy</strong></td>
-    <td>Improved UI layout consistency, refined navigation flow, updated icons and button placements.</td>
+    <td> Contribute to UI fixes, add proper JavaDocs.</td>
   </tr>
 
   <tr>
     <td><strong>Aurko</strong></td>
-    <td>Recorded and updated meeting minutes, contributed to UI fixes, added JavaDoc to event/notification related classes.</td>
+    <td>Record and update meeting minutes, contribute to UI fixes, add proper JavaDocs.</td>
   </tr>
 
   <tr>
     <td><strong>Salman</strong></td>
-    <td>Created and updated UML diagrams to match revised User model and event flows.</td>
+    <td>Create and update UML diagrams to match revised User model and event flows.</td>
   </tr>
 
   <tr>
     <td><strong>Subhan</strong></td>
-    <td>Adjusted Firebase structure to match updated User model, resolved minor logic issues in user/event synchronization.</td>
+    <td>Adjust Firebase structure to match updated User model, resolve minor logic issues in user, organizer and event synchronization.</td>
   </tr>
 </table>
 
