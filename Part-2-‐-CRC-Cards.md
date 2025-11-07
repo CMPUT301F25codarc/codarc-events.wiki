@@ -72,7 +72,7 @@
 
 | **Responsibility** | **Collaborator(s)** |
 |---|---|
-| Join or leave a waiting list for an event | EventWaitingList |
+| Join or leave a waiting list for an event | |
 | Accept or decline invitations | Event |
 | Receive and view notifications | UserProfileActivity |
 | Update user profile information |  |
@@ -151,7 +151,7 @@
 
 | **Responsibility** | **Collaborator(s)** |
 |---|---|
-| Randomly sample entrants for a round | EventWaitingList |
+| Randomly sample entrants for a round | |
 | Perform a lottery draw | Entrant |
 | Track selected entrants |  |
 | Redraw replacements on cancellations |  |
