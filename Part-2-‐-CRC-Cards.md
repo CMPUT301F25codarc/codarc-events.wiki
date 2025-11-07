@@ -24,8 +24,6 @@
 | Confirm selected entrants | |
 | Process cancellations and replacements |  |
 | Upkeep registration state |  |
-| Produce final enrolled list for export to CSV | |
-| Export the final enrolled list as CSV | |
 | Generate QR code for event |  |
 
 ## Class: EventBrowserActivity
@@ -143,8 +141,8 @@
 
 | **Responsibility** | **Collaborator(s)** |
 |---|---|
-| Remove events and profiles | |
-| Remove images |  |
+| Remove events and profiles | Organizer |
+| Remove images | Entrant  |
 | Review notification logs | |
 
 ## Class: LotteryService
@@ -167,4 +165,11 @@
 | Decode scanned data to event | Entrant |
 | Route scan to event page or join process | Organizer |
 
-Last updated: October 29th, 2025
+## Class: CSVExportService
+
+| **Responsibility** | **Collaborator(s)** |
+|---|---|
+| Produce final enrolled list for export to CSV | Event |
+| Export the final enrolled list as CSV | |
+
+Last updated: November 6, 2025
