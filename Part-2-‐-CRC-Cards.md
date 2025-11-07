@@ -70,9 +70,9 @@
 
 | **Responsibility** | **Collaborator(s)** |
 |---|---|
-| Join or leave a waiting list for an event | |
-| Accept or decline invitations | Event |
-| Receive and view notifications | UserProfileActivity |
+| Join or leave a waiting list for an event | Event |
+| Accept or decline invitations | UserProfileActivity |
+| Receive and view notifications |  |
 | Update user profile information |  |
 
 ## Class: EntrantDB
