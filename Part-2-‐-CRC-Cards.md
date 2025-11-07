@@ -30,7 +30,7 @@
 
 | **Responsibility** | **Collaborator(s)** |
 |---|---|
-| Display available events | EventRepository |
+| Display available events | EventDB |
 | Filter and sort events | Event |
 | Hold user search preferences | Entrant |
 | Build event query constraints |  |
