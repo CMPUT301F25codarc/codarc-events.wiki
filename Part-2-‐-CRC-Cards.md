@@ -161,7 +161,7 @@
 ---
 
 ## Class: QRCodeScannerActivity
-
+|---|---|
 | **Responsibility** | **Collaborator(s)** |
 | Decode scanned data to event |  |
 | Route scan to event page or join process |  |
