@@ -5,9 +5,9 @@
 
 | **Responsibility** | **Collaborator(s)** |
 |---|---|
-| Store event details and metadata | EventWaitingList |
-| Maintain poster for event pages | Organizer |
-| Provide poster URLs to event pages | LotteryService |
+| Store event details and metadata | Organizer  |
+| Maintain poster for event pages | LotteryService |
+| Provide poster URLs to event pages |  |
 | Maintain waiting list reference | |
 | Validate registration window | |
 | Manage event lifecycle (open or close registration) | |
@@ -27,9 +27,6 @@
 | Produce final enrolled list for export to CSV | |
 | Export the final enrolled list as CSV | |
 | Generate QR code for event |  |
-| Decode scanned data to event |  |
-| Route scan to event page or join process |  |
-
 
 ## Class: EventBrowserActivity
 
@@ -162,5 +159,11 @@
 | Send “won” and “not chosen” notifications |  |
 
 ---
+
+## Class: QRCodeScannerActivity
+
+| **Responsibility** | **Collaborator(s)** |
+| Decode scanned data to event |  |
+| Route scan to event page or join process |  |
 
 Last updated: October 29th, 2025
