@@ -149,8 +149,8 @@
 
 | **Responsibility** | **Collaborator(s)** |
 |---|---|
-| Randomly sample entrants for a round | |
-| Perform a lottery draw | Entrant |
+| Randomly sample entrants for a round | Entrant |
+| Perform a lottery draw | |
 | Track selected entrants |  |
 | Redraw replacements on cancellations |  |
 | Log outcomes of draws |  |
