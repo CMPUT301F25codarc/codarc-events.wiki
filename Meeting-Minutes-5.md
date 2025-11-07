@@ -20,7 +20,7 @@
 
   <tr>
     <td><strong>Timothy</strong></td>
-    <td> Contribute to UI fixes, add proper JavaDocs, pair programming with Junayed and Aurko.</td>
+    <td> Contribute to UI fixes, add proper JavaDocs, testing app functionalities , pair programming with Junayed and Aurko.</td>
   </tr>
 
   <tr>
