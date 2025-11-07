@@ -14,17 +14,19 @@
 
   <tr>
     <td><strong>Junayed</strong></td>
-    <td>UI adjustments, add proper JavaDocs, fix minor logic issues in event joining/leaving and profile display.</td>
+    <td>UI adjustments, add proper JavaDocs, fix minor logic issues in event joining/leaving and profile display, 
+        pair programming with Aurko and Timothy.</td>
   </tr>
 
   <tr>
     <td><strong>Timothy</strong></td>
-    <td> Contribute to UI fixes, add proper JavaDocs.</td>
+    <td> Contribute to UI fixes, add proper JavaDocs, pair programming with Junayed and Aurko.</td>
   </tr>
 
   <tr>
     <td><strong>Aurko</strong></td>
-    <td>Record and update meeting minutes, contribute to UI fixes, add proper JavaDocs.</td>
+    <td>Record and update meeting minutes, contribute to UI fixes, add proper JavaDocs,
+        pair programming with Junayed and Timothy.</td>
   </tr>
 
   <tr>
