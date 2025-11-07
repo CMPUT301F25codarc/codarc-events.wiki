@@ -58,7 +58,7 @@
 
 <hr>
 
-<h2> Script Planning for the Week</h2>
+<h2> Sprint Planning for the Week</h2>
 <table>
   <thead>
     <tr>
