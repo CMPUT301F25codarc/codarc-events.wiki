@@ -166,4 +166,12 @@
 | Decode scanned data to event |  |
 | Route scan to event page or join process |  |
 
+## Class: AdministratorActivity
+
+| **Responsibility** | **Collaborator(s)** |
+|---|---|
+| Remove events and profiles | |
+| Remove images |  |
+| Review notification logs | |
+
 Last updated: October 29th, 2025
