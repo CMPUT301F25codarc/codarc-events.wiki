@@ -23,3 +23,4 @@ carols23
 * [Meeting 3](https://github.com/CMPUT301F25codarc/codarc-events/wiki/Meeting-Minutes-3)
 * [Meeting 4](https://github.com/CMPUT301F25codarc/codarc-events/wiki/Meeting-Minutes-4)
 * [Meeting 5](https://github.com/CMPUT301F25codarc/codarc-events/wiki/Meeting-Minutes-5)
+* [Meeting 6](https://github.com/CMPUT301F25codarc/codarc-events/wiki/Meeting-Minutes-6)
