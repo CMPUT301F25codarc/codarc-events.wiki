@@ -90,7 +90,7 @@
 
 <hr>
 
-<h2>Feature Notes</h2>
+<h2>Takeaways</h2>
 
 <ul>
   <li>
@@ -120,15 +120,6 @@
       <li>Follow the Google Cloud Maps API.</li>
     </ul>
   </li>
-</ul>
-
-<hr>
-
-<h2>Summary</h2>
-<ul>
-  <li>Cloud Function to trigger on new notification documents.</li>
-  <li>FCM token used to map notifications to specific devices.</li>
-  <li>Notification channel to customize notification behavior on Android.</li>
 </ul>
 
 <hr>
