@@ -28,7 +28,7 @@
     <strong>Timothy:</strong>
     <ul>
       <li><strong>Done:</strong> Fixed code callback issues, implemented History page.</li>
-      <li><strong>To do:</strong> Javadocs, meeting minutes, assist with remaining tasks as needed.</li>
+      <li><strong>To do:</strong> Meeting minutes, Updated storyboards (UI Mockups), assist with remaining tasks as needed.</li>
     </ul>
   </li>
 
